@@ -51,8 +51,8 @@ foreach(TagItem tag in flash.Tags)
     }
 }
 
-string path = @"C:\Client.swf"
-using(Stream fileStream = File.Open(path, FileMode.Create))
+string asmPath = @"C:\asm_Client.swf"
+using(Stream fileStream = File.Open(asmPath, FileMode.Create))
 using(var output = new FlashWriter(fileStream))
 {
     flash.Assemble(output);
